@@ -7,5 +7,4 @@ Tu znajduje się dokumentacja do projektu Exam.
 * Uruchom skrypt https://github.com/ProjektKoncowyWSEI/Exam/blob/master/src/Exam/SqlDbScript/ExamUsers.sql
 
 2. Dodatkowe linki:
-
-Azure DevOps: https://dev.azure.com/WseiInzProject/Exam
+* Azure DevOps: https://dev.azure.com/WseiInzProject/Exam
