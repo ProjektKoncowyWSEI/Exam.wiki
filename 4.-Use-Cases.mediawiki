@@ -87,7 +87,7 @@ Use Case dla Admin, dodawanie bazy pytań
 | 1a3. Następuje wylogowania z systemu
 |-
 |
-| 
+
 | 2. W menu Administrator klika przycisk "Utwórz nowa bazę pytań"
 | 2a. Przycisk "Utwórz nowa bazę pytań" nie jest dostępny
 |-
@@ -100,7 +100,7 @@ Use Case dla Admin, dodawanie bazy pytań
 | 2a2. System wysyła powiadomienie do właściciela systemu z prośbą o nadanie uprawnień
 |-
 |
-| 
+
 | 3. Administrator wybiera serwer
 | 3a. Nie wyświetlają się dostępne serwery
 |-
@@ -116,11 +116,7 @@ Use Case dla Admin, dodawanie bazy pytań
 | 
 | 3b1. Następuje powrót do punktu 2 (otwarcie nowego okna z możliwością wybrania serwera)
 |-
-| 
-| 
-| 
-|-
-| 
+|  
 | 4. System sprawdza dostępność bazy i informuje Administratora o powodzeniu komunikatem
 | 4a. Nie udało się zapisać bazy
 |-
