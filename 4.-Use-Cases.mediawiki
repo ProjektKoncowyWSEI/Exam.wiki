@@ -1,0 +1,53 @@
+{| class="wikitable"
+! Dodawanie nowego pytania
+! 
+! 
+|-
+| Aktor - Nauczyciel
+| Nauczyciel
+| Rozszerzenia (sprawdzanie problemów)
+|-
+| Warunek początkowy
+| Nauczyciel jest zalogowany do systemu
+| 
+|-
+| Warunek końcowy
+| Zapisanie nowego pytania przez nauczyciela do bazy dancyh
+| 
+|-
+| Główny scenariusz powodzenia
+| 1.Logowanie do systemu
+| 
+|-
+| 
+| 2.Wybór bazy danych
+| 2a Baza danych nie istnieje -> stworzenie nowej bazy danych i przejscie do punktu 3
+|-
+| 
+| 3.Wybór opcji wprowadzenie nowego pytania(tekstowe,obrazkowe)
+| 3a Jeśli wybrano tekstowe uruchomienie formularza do wprowadzenia pytania tekstowego dodanie tekstu i przejscie do punktu 33b Jeśli wybrano obrazkowe uruchomienie formularza do wprowadzenia pytania obrazkowego dodanie obrazka  i przejscie do punktu 3
+|-
+| 
+| 4. Wybór opcji konkretnego pytania(czy odpowiedź -> jedna , wiele , porównanie , przenoszenie )
+| 
+|-
+| 
+| 5. Zaznaczenie poprawnych odpowiedzi
+| 
+|-
+| 
+| 6. Zapis pytania
+| 6a Wprowadzone pytanie jest niekompletne -> wyświetlenie komunikatu i powrót do punktu 2.6b Wprowadzone pytani jest kompletne -> wyświetlenie komunikatu i przejscie do punktu 7
+|-
+| 
+| 7. Wylogowanie z systemu
+| 
+|-
+| 
+| 
+| 
+|-
+| Edytowanie istniejącego pytania
+| 
+| 
+|}
