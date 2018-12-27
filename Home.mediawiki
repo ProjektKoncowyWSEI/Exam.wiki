@@ -1,4 +1,4 @@
-Tu znajduje się dokumentacja do projektu Exam.
+**Tu znajduje się dokumentacja do projektu Exam.**
 
 1. Uruchomienie aplikacji
 * Utwórz Bazę danych o nazwie ExamUsers
