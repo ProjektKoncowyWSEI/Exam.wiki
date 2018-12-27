@@ -143,22 +143,19 @@ Use Case dla Ucznia:
 ! Aktor
 ! Uczeń
 ! Rozszerzenia
-! 
 |-
 | Warunek początkowy
 | Uczeń musi być zalogowany do systemu
-| 1a. Początkowy login narzucony z uczelni, możliwość zmiany hasła po pierwszym zalogowaniu
-| 
+| 1a. Początkowy login narzucony z uczelni, możliwość zmiany hasła po pierwszym zalogowaniu 
 |-
 | 
 | 
-| 1b. Logowanie jest poprawne - zalogowano
-| 
+| 1b. Logowanie jest poprawne - zalogowano 
 |-
 | 
 | 
 | 1c. Logowanie niepoprawne - formularz logowania dostępny ponownie
-| 
+
 |-
 | 
 | 
@@ -167,60 +164,60 @@ Use Case dla Ucznia:
 | 
 | 
 | 2a. Reset hasła narzuconego po zalogowaniu w panelu edycji profilu studenta
-| 
+ 
 |-
 | Uczeń musi dokonać opłaty czesnego
 | Opłata dokonana tradycyjnym przelewem lub możliwość skorzystania z PayU
-| 
+ 
 | 
 |-
 | Uczeń musi mieć minimalną ilość obecności na zajęciach
 | Obecności jedynie do wglądu studenta
-| 
+ 
 | 
 |-
 | Warunek końcowy
 | Ukończenie egzaminu niezależnie od wyniku
 | Podgląd wszystkich pytań i udzielonych odpowiedzi - za zaznaczeniem popełnionych błędów
-| 
+ 
 |-
 | Główny scenariusz powodzenia
 | 1. Uczeń wybiera prowadzącego i przedmiot
-| 
+ 
 | 
 |-
 | 2. Uczeń wybiera egzamin testowy lub od razu właściwy (zaliczeniowy z ocen)
 | 2a. Wybór egzaminu testowego dostępny zawsze
-| 
+
 | 
 |-
 | 
 | 2b. Wybór egzaminu właściwego niedostępy gdy nie spełnione kryterium obecności
-| 
+
 | 
 |-
 | 3. Przy wersji testowej student ma możliwość podejrzenia odpowiedzi i czas jest nieograniczony
-| 
+ 
 | 
 | 
 |-
 | 4. Student kończy egzamin w określonym czasie i widzi jego wynik
 | 4a. Czas się skończy¸ uczeń nie może powrócić do pytań- widzi wynik końcowy
-| 
+ 
 | 
 |-
 | 
 | 4b. Student ukończy egzamin przed czasem i może zapisać egzamin i przejść do podsumowania
-| 
+ 
 | 
 |-
 | 5. Przy wersji testowej ma możliwość wykonania egzaminu dowolną ilość razy
 | 5a. Egzaminy testowe pobierają pytania losowo z bazy pytań
-| 
+ 
 | 
 |-
 | 6. Przy wersji właściwej ilość podejść określa egzaminator
-| 
+ 
 | 
 | 
 |}
