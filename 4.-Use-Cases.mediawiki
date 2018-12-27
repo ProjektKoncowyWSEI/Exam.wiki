@@ -51,3 +51,91 @@
 | 
 | 
 |}
+
+
+Use Case dla Admin
+{| class="wikitable"
+! Aktor
+! Admin
+! Rozszerzenia
+|-
+| Warunek początkowy
+| Administrator jest zalogowany do systemu
+| 
+|-
+| 
+| Administrator chce dodać nową bazę pytań
+| 
+|-
+| Warunek końcowy
+| Nowa baza zostaje zapisana na serwerze
+| 
+|-
+| Główny scenariusz powodzenia
+| 1. Admin klika przycisk "Menu"
+| 1a. Przycisk Menu nie jest widoczny
+|-
+| 
+| 
+| 1a1. System nie rozpoznaje użytkownika jako Administratora
+|-
+| 
+| 
+| 1a2. System wysyła powiadomienie do właściciela systemu z prośbą o nadanie uprawnień
+|
+| 
+| 
+| 1a3. Następuje wylogowania z systemu
+|-
+| 
+| 2. W menu Administrator klika przycisk "Utwórz nowa bazę pytań"
+| 2a. Przycisk "Utwórz nowa bazę pytań" nie jest dostępny
+|-
+| 
+| 
+| 2a1. System nie rozpoznaje użytkownika jako Administratora
+|-
+| 
+| 
+| 2a2. System wysyła powiadomienie do właściciela systemu z prośbą o nadanie uprawnień
+|-
+| 
+| 3. Administrator wybiera serwer
+| 3a. Nie wyświetlają się dostępne serwery
+|-
+| 
+| 
+| 3a1. System pozwala na wprowadzenie nazwy
+|-
+| 
+| 
+| 3b. System nie znajduje wprowadzonego serwera
+|-
+| 
+| 
+| 3b1. Następuje powrót do punktu 2 (otwarcie nowego okna z możliwością wybrania serwera)
+|-
+| 
+| 
+| 
+|-
+| 
+| 4. System sprawdza dostępność bazy i informuje Administratora o powodzeniu komunikatem
+| 4a. Nie udało się zapisać bazy
+|-
+| 
+| 
+| 4a1. Zwrócony jest komunika z przyczyna problemu
+|-
+| 
+| 
+| 4a2. Następuje przekierowanie do punktu 2 lub 3 w zależności od treści komunikatu
+|-
+| 
+| 
+| 4a2a. Powrót do punktu 2 dla komunikatu: Baza o tej nazwie już istnieje
+|-
+| 
+| 
+| 4a2b. Powrót do punktu 3 dla komunikatu: Brak pamięci na serwerze
+|}
