@@ -81,11 +81,12 @@ Use Case dla Admin, dodawanie bazy pytań
 | 
 | 
 | 1a2. System wysyła powiadomienie do właściciela systemu z prośbą o nadanie uprawnień
-|
+|-
 | 
 | 
 | 1a3. Następuje wylogowania z systemu
 |-
+|
 | 
 | 2. W menu Administrator klika przycisk "Utwórz nowa bazę pytań"
 | 2a. Przycisk "Utwórz nowa bazę pytań" nie jest dostępny
