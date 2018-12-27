@@ -99,6 +99,7 @@ Use Case dla Admin, dodawanie bazy pytań
 | 
 | 2a2. System wysyła powiadomienie do właściciela systemu z prośbą o nadanie uprawnień
 |-
+|
 | 
 | 3. Administrator wybiera serwer
 | 3a. Nie wyświetlają się dostępne serwery
