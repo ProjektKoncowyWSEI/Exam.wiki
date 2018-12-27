@@ -1,7 +1,7 @@
 Use Case dla Nauczyciela:
 
 {| class="wikitable"
-! Dodawanie nowego pytania
+! | Dodawanie nowego pytania
 ! 
 ! 
 |-
@@ -49,9 +49,6 @@ Use Case dla Nauczyciela:
 | 
 | 
 |-
-| Edytowanie istniejącego pytania
-| 
-| 
 |}
 
 
