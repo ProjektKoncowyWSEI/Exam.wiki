@@ -52,7 +52,7 @@ Use Case dla Nauczyciela:
 |}
 
 
-Use Case dla Admin
+Use Case dla Admin, dodawanie bazy pytań
 {| class="wikitable"
 ! Aktor
 ! Admin
