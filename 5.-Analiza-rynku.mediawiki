@@ -1,0 +1,45 @@
+{| class="wikitable"
+! Nazwa
+! Adres
+! Technologia
+! Opis
+! Możliwości
+! System odpowiedzi 
+|-
+| Przepytywacz Ania
+| style="text-align: right;" | http://www.lo13.edu.lodz.pl/13P/programy/przep.html
+| Deskop
+| Program deskopowy - Prosty program wspomagającym naukę słownictwa języków obcych oraz innego materiału, w którym nauka oparta jest na schemacie zapamiętywania par słów, bądź par np. zdarzenie - data. Jeśli więc masz już dość zapisywania dwustronnie karteczek i losowania, albo Twoje rodzeństwo nie ma już siły Cię odpytać, to jest to program właśnie dla Ciebie
+| - podawanie pytań tekstowych- odpowiedz na pytania- program podaje w czasie rzeczywistym ilość odpowiedzi prawidłowych i ich procent . - Brak możliwości nauki tylko przepytywanie
+| Jednokrotny wybór
+|-
+| Pytaczmaster
+| http://pytaczmaster.pl
+| Deskop
+| Pytacz Master to darmowy program do nauki słówek z języka obcego, podpunktów, dat historycznych, stolic państw, symboli pierwiastków, zadań matematycznych, itp. Po instalacji dostępne są przykładowe testy, jednak głównym zamierzeniem programu jest możliwość tworzenia własnych za pomocą Edytora Testów z materiału, którego potrzebujemy się nauczyć np. na kartkówkę
+| Posiada trzy tryby : - Zwykłe przepytywanie ( z podpowiedziami lub bez) - Nauka zaawansowana (Pozwala ona na rozbicie nauki na wiele etapów (np. po 20 słówek dziennie). Ponadto program będzie nam proponował powtórki w celu utrwalenia materiału. Nasz aktualny procent zaliczenia testu widzimy w kolumnie Postęp, a więcej informacji znajdziemy w zakładce o tej samej nazwie.) -Sprawdzian (polega on na tym, że z każdego słówka jesteśmy pytani tylko jeden raz. Dzięki temu dokładnie widzimy na ile opanowaliśmy materiał. Po zakończeniu wystawiana jest ocena w skali od 1 do 6. Sprawdzian, tak samo jak zwykłe przepytywanie nie ma wpływu na postęp i powtórki)
+| Jednokrotny wybór , Wpisanie odpowiedzi z klawiatury
+|-
+| Formularze dysku google
+| http://www.google.com/apps/intl/pl/edu/
+| Online
+| Testy tworzy się w prosty sposób wpisując treść pytania, ewentualną podpowiedź oraz typ pytania. Mamy do wyboru wiele pytań
+| -dodawanie pytań -sprawdzian wiedzy
+| Tekst – uczniowie muszą podać samodzielnie krótką odpowiedź Tekst akapitu – odpowiedź również jest wpisywana samodzielnie ale może być dłuższa Jednokrotny wybór – w tym trybie uczniowie wybierają jedną z wielu podanych odpowiedzi. W tym wypadku można również wybrać jaka treść ma zostać wyświetlona w zależności od udzielonej odpowiedzi Wielokrotny wybór – umożliwia umieszczenie i wybór wielu poprawnych odpowiedzi Wybierz z listy – podobnie jak w przypadku jednokrotnego wyboru uczniowie wybierają jedną właściwą odpowiedź Skala i siatka – to tryby umożliwiające ocenę
+| |-
+| Testwiedzy
+| http://testwiedzy.pl/
+| Online
+| Portal do sprawdzania swojej wiedzy na różne tematy
+| -dodawanie nowych testów/pytań -sprawdzanie swojej wiedzy z istniejących testów-mamy do dyspozycji możliwość ustawienia czasu na daną odpowiedz
+| Jednokrotny wybór
+
+|-
+| Moodle
+| https://moodle.org
+| Online - na własnym serwerze
+| System do zarządzania treścią wyposażony w funkcje takie jak dziennik ocen, kalendarz czy moduły pozwalające na szybkie sprawdzanie wiedzy i przesyłanie plików
+| Możliwość tworzenia własnych kursów/sprawdzianów wiedzy/oceniania/przesyłania plików/komunikacja z nauczycielem/forum
+| Jednokrotny wybór,wielokrotny wybór, możliwość dodania pliku graficznego do pytania
+
+|}
